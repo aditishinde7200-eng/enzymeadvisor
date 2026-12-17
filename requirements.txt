@@ -1,7 +1,9 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch
+
+torch==2.6.0+cpu
 fair-esm
 gpytorch
+linear-operator==0.6.1
 scikit-learn
 numpy
 streamlit
